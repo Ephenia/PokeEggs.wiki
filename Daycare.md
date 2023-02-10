@@ -23,7 +23,7 @@ Breed Karma = The value of breeding Karma
 
 // 2 Pikachu breeding as an example
 (((320 - 50 (considering compatibility level is 3) - 40 (if we have a Poke Radar chain of Pikachu at 45) - 10) * 10) - 0 (considering we just started breeding them))
-// Value is 2600
+// Value is 2200
 ```
 
 The value is the odds of the first check. This check needs to first pass before an egg is checked to be generated. These odds are also shown as your Pokémon are breeding.
