@@ -5,7 +5,7 @@ Navigation currently exists with the following areas:
 * [Party](Party)
 * [Pokédex](Pokédex)
 * [Pokémon Box](Pokémon_Box)
-* [Item Bag](Item_Bag)
+* [Item Bag](Item-Bag)
 * [World Map 🔒](World_Map)
 * [Poke Radar 🔒](Poke_Radar)
 * [Daycare](Daycare)
